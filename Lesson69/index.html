@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Yes or No</title>
+    <link rel="stylesheet" href="common.css">
+  </head>
+  <body>
+    <h1>質問をしたら yes か no で答えてくれます</h1>
+    <p>※まれに「maybe」がでることがあります</p>
+
+
+    <form id="searchForm">
+      <input
+        type="text"
+        id="question"
+        placeholder="質問を入力してください"
+        required
+      >
+      <button type="submit">決めてもらう</button>
+    </form>
+
+    <h2 id="showQuestion"></h2>
+    <h2 id="answer"></h2>
+    <div id="photo_list"></div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+
